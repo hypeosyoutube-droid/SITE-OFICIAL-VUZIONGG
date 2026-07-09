@@ -1,0 +1,397 @@
+<!DOCTYPE html><html class="light" lang="pt-BR" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>VuzionGG | Site Oficial!</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#00bcd4", // Cyan for interface details/icons
+                        "secondary": "#22c55e", // Light Green for action buttons/WhatsApp
+                        "background": "#ffffff", // White main background
+                        "surface": "#f8fafc",
+                        "on-surface": "#0f172a", // High contrast text
+                        "on-background": "#0f172a", // High contrast text
+                        "surface-variant": "#f1f5f9",
+                        "outline": "#e2e8f0",
+                        "whatsapp": "#22c55e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.5rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "stack-gap": "16px",
+                        "margin-desktop": "48px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "headline-md": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        html { scroll-behavior: smooth; }
+        .glass-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+        }
+        .glass-card:hover {
+            border-color: #00bcd4;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-active {
+            color: #00bcd4;
+            border-bottom: 2px solid #00bcd4;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary/20">
+<!-- Header Section -->
+<header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-outline">
+<div class="flex justify-between items-center h-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="font-display-lg text-[24px] font-bold text-primary">VuzionGG</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-on-surface/70 hover:text-primary transition-colors duration-200 text-primary border-b-2 border-primary" href="#home">Home</a>
+<a class="font-body-md text-on-surface/70 hover:text-primary transition-colors duration-200" href="#catalog">Catálogo</a>
+<a class="font-body-md text-on-surface/70 hover:text-primary transition-colors duration-200" href="#details">Detalhes</a>
+<a class="font-body-md text-on-surface/70 hover:text-primary transition-colors duration-200" href="#support">Suporte</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="bg-secondary hover:bg-secondary/90 text-white px-5 py-2 rounded-full font-label-sm transition-transform active:scale-95 flex items-center gap-2 shadow-sm" href="https://wa.link/cwcuux">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                    Suporte via WhatsApp
+                </a>
+</div>
+</div>
+</header>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden py-24 bg-white" id="home">
+<div class="absolute inset-0 z-0 opacity-10">
+<div class="absolute top-0 -left-1/4 w-1/2 h-1/2 bg-primary/30 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 -right-1/4 w-1/2 h-1/2 bg-secondary/20 blur-[120px] rounded-full"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<div class="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 px-4 py-1.5 rounded-full mb-6">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-primary font-bold text-[12px] tracking-wider uppercase">CONTAS, KEYS COM PREÇO BAIXO.</span>
+</div>
+<h1 class="font-display-lg text-[40px] md:text-[64px] leading-tight mb-6 text-on-background">
+                    Eleve sua Experiência no <br>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Universo Digital</span>
+</h1>
+<p class="font-body-lg text-on-surface/80 max-w-2xl mx-auto mb-10 text-[18px]">A VuzionGG reúne Keys Steam, contas de alto nível e preços baixos em todos os produtos, com entrega garantida e suporte via Whatsapp.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="w-full sm:w-auto bg-primary text-white font-bold px-10 py-4 rounded-xl transition-all hover:bg-primary/90 hover:shadow-lg active:scale-95" href="#catalog">
+                        Explorar Catálogo
+                    </a>
+<a class="w-full sm:w-auto border-2 border-outline bg-white text-on-background font-bold px-10 py-4 rounded-xl hover:border-primary hover:text-primary transition-all active:scale-95" href="#support">
+                        Como Funciona?
+                    </a>
+</div>
+</div>
+</section>
+<!-- Product Catalog Section -->
+<section class="py-24 bg-surface-variant/30" id="catalog">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+<div>
+<h2 class="font-display-lg text-[32px] text-on-background mb-2">Produtos em Destaque</h2>
+<p class="text-on-surface/70 font-body-md">Nossa seleção de contas e keys.</p>
+</div>
+<div class="h-px flex-1 bg-outline hidden md:block mx-12 mb-4"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="glass-card flex flex-col group h-full rounded-2xl overflow-hidden">
+<div class="aspect-[3/4] relative overflow-hidden bg-slate-200">
+<img alt="Conta Blox Fruits LVL 2800" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbpOkXVsRFUgY-8gDlbBva9--Gn3WylOZDt9GraaSGZQCxoPcmjo-VfnBDfSfEVeWmQu_yj9NBiEe4izxYNiWEVfrijJTslP-4M-QGBlgnxDLipXTpQ2s6fdbixyLtUp8wmAXemQyhiKorZs0bS1kApMoJpUMDAdhcQLaZNHmk0pjbHMNRRRRKJBTT7LQEs-cLG4wCW_ph-o6xC7GD4nMM0XGOUVQtQy7ozqZN2hxY9NvYP_4Up0ELEves0N9BVycfhZjloQ7ja6Q3Hjc">
+<div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-lg font-bold text-[12px] shadow-md">LVL 2800</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-bold text-[18px] text-on-background mb-2 leading-tight">CONTA LVL 2800 + GODHUMAN</h3>
+<p class="text-on-surface/70 text-[14px] mb-6 line-clamp-2">Acesso a conta com LVL Maximo (2800) e Godhuman desbloque...</p>
+<div class="mt-auto">
+<div class="text-primary font-bold text-[20px] mb-4">R$ 20,00</div>
+<a class="block text-center bg-slate-100 text-on-background hover:bg-primary hover:text-white py-3 rounded-xl font-bold transition-all" href="#product-1">Ver Detalhes</a>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="glass-card flex flex-col group h-full rounded-2xl overflow-hidden">
+<div class="aspect-[3/4] relative overflow-hidden bg-slate-200">
+<img alt="Conta Blox Fruits LVL Sortido" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2twlsVFEDbk0mIjHpd8N_V9kYirYujnypwuz5s-Oz51kRgaOp-N6CpGGXuaa4zuMU5hQhizCs192Z1Njj7N0LRJswjjTJPBA6j3zd3GZ3L3j65Q5S3ygS_hkSEZfyFVOaMBij7iVtKfbEgs_1N5q3r__aQ_Ib4rTTm5t6NFC_40Pr4N9iBI_GNPzWb88MK-XtN9qpwcWLO44Wc2fqQaLZ2L11bcMpiXKPnmerTo4EUq4etuP-Bps_vUi4K4IB84B3idE">
+<div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 rounded-lg font-bold text-[12px] shadow-md">SORTIDO</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-bold text-[18px] text-on-background mb-2 leading-tight">CONTA LVL SORTIDO + FRUTAS</h3>
+<p class="text-on-surface/70 text-[14px] mb-6 line-clamp-2">Contas com level sortido (1000+) e frutas misteriosas.</p>
+<div class="mt-auto">
+<div class="text-primary font-bold text-[20px] mb-4">R$ 20,00</div>
+<a class="block text-center bg-slate-100 text-on-background hover:bg-primary hover:text-white py-3 rounded-xl font-bold transition-all" href="#product-2">Ver Detalhes</a>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="glass-card flex flex-col group h-full rounded-2xl overflow-hidden">
+<div class="aspect-[3/4] relative overflow-hidden bg-slate-200">
+<img alt="Serviço de Conta Personalizada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWHK87oUgFtIAxwCOk0bOAnVXAF-FEtvtGZ_mL_rCxFPFllqPFvpvPkyxPhkb_2Pm46oN4TAp3YZ-uOdRpmaVlspwUjdfo01BpizltT7j1YiR9cbjLJTv4IZ5Mpw-bbgWrWBp5K9nLeQXO4KQBX9Vb7OUb-CzqHSjJfUdn60yFT1N_zwMUl0QqZIp_JOh2g8XLMYq40kF5IJSBtldHp6eOMUasqKVXo_BKIVlUo56zsZaL5GucX6ICkWJt1CxpYbfIDSY">
+<div class="absolute top-4 left-4 bg-slate-600 text-white px-3 py-1 rounded-lg font-bold text-[12px] shadow-md">CUSTOM</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-bold text-[18px] text-on-background mb-2 leading-tight">CONTA PERSONALIZADA</h3>
+<p class="text-on-surface/70 text-[14px] mb-6 line-clamp-2">Personalizamos sua conta do seu jeito com base no nosso estoque.<br></p>
+<div class="mt-auto">
+<div class="text-primary font-bold text-[20px] mb-4">Consultar</div>
+<a class="block text-center bg-slate-100 text-on-background hover:bg-primary hover:text-white py-3 rounded-xl font-bold transition-all" href="#support">Ver Detalhes</a>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="glass-card flex flex-col group h-full rounded-2xl overflow-hidden">
+<div class="aspect-[3/4] relative overflow-hidden bg-slate-200">
+<img alt="Chave Steam Jogos Aleatórios" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHs-ThvLs1g7g9Cl9qkZZ-ofohI4yTQB41dJ6QoW2APSeABJlrfoZk0PuTOs4bzF7ofjhSjBL58JDh5jVwG7MOILIQyS5ES4-NZ2OCswZNNo4HsM53L96cjt_MvjTDoRIq9iqq5J-AnIIX86SvT0HAezgK4-R90AxGMCua4l6HS2tQyzZFky3dsjoJPsq3WDNVh1FBC8BFXlqwmklY8NjPPDgCtY7lYWemD17_fHvH_XqcM8kbNcI-zrgNX0MLTE0F9ik">
+<div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-lg font-bold text-[12px] shadow-md">KEY STEAM</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-bold text-[18px] text-on-background mb-2 leading-tight">KEY STEAM JOGOS DE (R$ 50-100)</h3>
+<p class="text-on-surface/70 text-[14px] mb-6 line-clamp-2"><br></p>
+<div class="mt-auto">
+<div class="text-slate-400 font-bold text-[20px] mb-4">INDISPONÍVEL</div>
+<div class="block text-center bg-slate-50 text-slate-400 py-3 rounded-xl font-bold cursor-not-allowed">SEM ESTOQUE</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Details Section -->
+<section class="py-24 space-y-32" id="details">
+<!-- Detail 1 -->
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-16 items-center" id="product-1">
+<div class="order-2 md:order-1">
+<span class="text-primary font-bold tracking-widest uppercase mb-4 block text-[14px]">NOSSOS DESTAQUES:</span>
+<h2 class="font-display-lg text-[36px] md:text-[48px] leading-tight mb-6 text-on-background">Conta LVL 2800 + Godhuman</h2>
+<div class="space-y-4 mb-10 text-on-surface/80">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<p class="font-medium">Level Máximo 2800</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<p class="font-medium">Estilo de luta Godhuman desbloqueado.</p>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<p class="font-medium">Entrega de dados + Suporte via Whatsapp.</p>
+</div>
+</div>
+<div class="bg-surface p-8 rounded-2xl border border-outline mb-8 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="text-on-surface/60 font-medium">Pagamento via Pix</span>
+<span class="text-primary font-bold text-[28px]">R$ 20,00</span>
+</div>
+<div class="text-sm text-on-surface/60 flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-secondary text-[18px]">bolt</span>
+                            Liberação após confirmação de pagamento.
+                        </div>
+<a class="flex items-center justify-center gap-3 bg-secondary py-4 rounded-xl font-bold text-[18px] text-white hover:bg-secondary/90 transition-all hover:shadow-lg active:scale-95" href="https://wa.link/cwcuux">
+<span class="material-symbols-outlined">chat</span>
+                            Comprar via WhatsApp
+                        </a>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<div class="rounded-3xl overflow-hidden shadow-xl border border-outline group">
+<div class="aspect-video bg-slate-100 relative">
+<img alt="Visualização da Conta Premium" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7PaNw2OZF2mmk6Ax6qqzY_AsYC5Hc-Jo2Nmqq73AutjBnONKTcWGuvbv0_Qh5IpcBRTUgs6NXJ95dUq5oayMZ3ZleL9ThAoKf6awhQErhF81ntIxW2BguuJP9WTVAC6WvGcIM7ldjrrU9pS4pU70r92fNkNLsysmwE1fLYIbRuTyJhr9mK-HEKCY7XSjpnaqg13tYVJG07n4m6_OREoWUjfWLjYWOTfosXtrQslvqGfYLvd6iTicjKCGC4FAGwMphTsM406PT_NMz7sQ">
+<div class="absolute inset-0 bg-gradient-to-t from-white/40 to-transparent flex items-end p-8">
+<div class="flex gap-4">
+<div class="bg-white/90 backdrop-blur-md p-3 rounded-xl border border-outline shadow-sm">
+<p class="text-[10px] text-on-surface/60 font-bold uppercase">Estilo</p>
+<p class="font-bold text-on-background">Godhuman</p>
+</div>
+<div class="bg-white/90 backdrop-blur-md p-3 rounded-xl border border-outline shadow-sm">
+<p class="text-[10px] text-on-surface/60 font-bold uppercase">Level</p>
+<p class="font-bold text-on-background">2800</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Detail 2 -->
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-16 items-center" id="product-2">
+<div class="rounded-3xl overflow-hidden shadow-xl border border-outline order-1">
+<div class="aspect-video bg-slate-100 relative">
+<img alt="Visualização de Contas com Frutas" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC93klKLViqB_h8H0NP8DjSV8FI7MTQFwQc5L9oSJb-Zw09ZZ5g__WBFkgiC8B3m49Z4cinOUlFUmJetsgEhn_S4uMkxYTAtCGRm7OWnfgltqmQQXp8j55h_Rfc_KjwegJDtyGd_F-4KkRZtKfi0ek-XEnmhnHK5O9P95OWupdqa4tTxkeYtzNTdqxWo5zBI_VNbF9ZWjuY27LFLVoFi4gY_qoMypjo5qkmkrm8MN97UVE2BYnGWuAZebfHorJN3cKxGu38lOXIKsFI04Q">
+</div>
+</div>
+<div class="order-2">
+<span class="text-primary font-bold tracking-widest uppercase mb-4 block text-[14px]">Level Sortido</span>
+<h2 class="font-display-lg text-[36px] md:text-[48px] leading-tight mb-6 text-on-background">Conta LVL Sortido + Frutas Misteriosas</h2>
+<p class="text-on-surface/80 text-[18px] mb-8">Comece sua jornada com vantagem: contas a partir do LVL 1000+ e frutas misteriosas em todas as contas.</p>
+<div class="bg-surface p-8 rounded-2xl border border-outline mb-8 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="text-on-surface/60 font-medium">Valor:</span>
+<span class="text-primary font-bold text-[28px]">R$ 20,00</span>
+</div>
+<a class="flex items-center justify-center gap-3 bg-secondary py-4 rounded-xl font-bold text-[18px] text-white hover:bg-secondary/90 transition-all hover:shadow-lg active:scale-95" href="https://wa.link/cwcuux">
+<span class="material-symbols-outlined">chat</span>
+                            Comprar via WhatsApp
+                        </a>
+</div>
+</div>
+</div>
+<!-- Detail 3 (Key Steam) -->
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop" id="product-4">
+<div class="bg-white rounded-[32px] overflow-hidden p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 border border-outline shadow-sm">
+<div class="w-full md:w-1/3">
+<img alt="Steam Key Premium" class="w-full h-auto rounded-2xl shadow-md grayscale opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdKQJPheAj-R90kU3aia7BPW1vZH40aBIvCufhZ6YrwzQTSFcWZYScmxscLBXgKExItl-5ITa93eHICb3KyQF2UzCyUkEW6wkwQaqtEwrjiVQXXGWwaKH_5BM3rgypqAW1fAQHf1nHGQsHvclwOeen5ZDtfvcyk6_MmVmxS82OwWpzJoEtiXYXs6LPdEItJxRfgCCI_rLuUIODQ8zUWzH98DNoXDLJuO2Plrto8ZmqFKEOmPzs9UEokOGOeheen0bpOVM">
+</div>
+<div class="flex-1 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-4 mb-6">
+<span class="material-symbols-outlined text-slate-400 text-[40px]">vpn_key</span>
+<span class="font-display-lg text-[24px] text-slate-400">Steam Key</span>
+</div>
+<h3 class="font-display-lg text-[28px] md:text-[40px] mb-4 text-slate-500 uppercase">Indisponível no Momento</h3>
+<p class="text-on-surface/60 font-body-md mb-8 max-w-xl"><br></p>
+<div class="flex flex-col md:flex-row items-center gap-8">
+<div class="text-slate-300 font-display-lg text-[32px] line-through">R$ 50,00</div>
+<div class="w-full md:w-auto bg-slate-100 px-8 py-4 rounded-xl text-slate-400 font-bold flex items-center justify-center gap-2 cursor-not-allowed border border-outline">
+<span class="material-symbols-outlined">block</span>
+                                SEM ESTOQUE
+                            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Support & Trust Section -->
+<section class="py-24 bg-surface-variant/20" id="support">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-display-lg text-[32px] md:text-[48px] mb-16 text-on-background">Por que confiar na VuzionGG?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-8 rounded-3xl bg-white border border-outline shadow-sm hover:border-primary transition-colors">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-[32px]">verified_user</span>
+</div>
+<h4 class="font-bold text-[20px] mb-3 text-on-background">Preço Baixo</h4>
+<p class="text-on-surface/70">As melhores contas e produtos digitais com preço baixo em toda a nossa loja.</p>
+</div>
+<div class="p-8 rounded-3xl bg-white border border-outline shadow-sm hover:border-secondary transition-colors">
+<div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-secondary text-[32px]">support_agent</span>
+</div>
+<h4 class="font-bold text-[20px] mb-3 text-on-background">Suporte via Whatsapp</h4>
+<p class="text-on-surface/70">Atendimento via WhatsApp para tirar qualquer dúvida antes e após a compra.</p>
+</div>
+<div class="p-8 rounded-3xl bg-white border border-outline shadow-sm hover:border-primary transition-colors">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-[32px]">bolt</span>
+</div>
+<h4 class="font-bold text-[20px] mb-3 text-on-background">Entrega Rapida</h4>
+<p class="text-on-surface/70"> Entrega rápida e segura após a confirmação do pagamento via Pix.</p>
+</div>
+</div>
+<!-- CTA Final -->
+<div class="mt-20 p-12 bg-white border border-outline rounded-[40px] relative overflow-hidden shadow-lg">
+<div class="relative z-10">
+<h3 class="font-display-lg text-[24px] md:text-[36px] mb-4 text-on-background">Ainda tem alguma dúvida?</h3>
+<p class="text-on-surface/70 text-[18px] mb-8">Chame no nosso Whatsapp e fale conosco. Clique no botão abaixo.</p>
+<a class="inline-flex items-center gap-3 bg-secondary hover:bg-secondary/90 text-white px-12 py-5 rounded-2xl font-bold text-[20px] transition-all hover:shadow-xl active:scale-95 shadow-md" href="https://wa.link/j0lp1z">
+<span class="material-symbols-outlined">chat</span>
+                            Falar com Atendimento
+                        </a>
+</div>
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/5 blur-[100px] rounded-full"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-outline pt-20 pb-10">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-2">
+<h2 class="font-display-lg text-primary text-[28px] mb-6 font-bold">VuzionGG</h2>
+<p class="text-on-surface/70 font-body-md max-w-sm mb-8">
+                        Seu parceiro de confiança para contas gamer e produtos digitais de alta performance. Com qualidade e segurança em primeiro lugar.
+                    </p>
+</div>
+<div>
+
+<ul class="space-y-4 text-on-surface/60 font-body-md">
+<li class=""><a class="hover:text-primary transition-colors" href="#home">Home</a></li>
+<li class=""></li>
+<li class=""></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-on-background">Suporte</h4>
+<ul class="space-y-4 text-on-surface/60 font-body-md">
+<li class=""><a class="hover:text-primary transition-colors" href="https://wa.link/cwcuux">WhatsApp</a></li>
+<li class=""></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-outline flex flex-col md:flex-row justify-between items-center gap-4">
+
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2 opacity-70">
+<span class="material-symbols-outlined text-primary">payments</span>
+<span class="text-[12px] font-bold text-on-background">Pagamentos via PIX</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll spy for navigation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary', 'border-b-2', 'border-primary');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('text-primary', 'border-b-2', 'border-primary');
+                }
+            });
+        });
+    </script>
+
+
+</body></html>
